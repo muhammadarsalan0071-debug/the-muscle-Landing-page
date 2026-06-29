@@ -1,0 +1,13 @@
+<svg width="1200" height="580" viewBox="0 0 1200 580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#1d1d1d"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="580" fill="url(#g)"/>
+  
+  <path d="M 120 460 L 120 280 L 170 380 L 220 280 L 220 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.5"/><path d="M 300 460 L 300 280 L 350 380 L 400 280 L 400 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.58"/><path d="M 480 460 L 480 280 L 530 380 L 580 280 L 580 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.66"/><path d="M 660 460 L 660 280 L 710 380 L 760 280 L 760 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.74"/><path d="M 840 460 L 840 280 L 890 380 L 940 280 L 940 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.8200000000000001"/><path d="M 1020 460 L 1020 280 L 1070 380 L 1120 280 L 1120 460" fill="none" stroke="#C6FF3D" stroke-width="10" opacity="0.9"/>
+
+  <rect width="1200" height="580" fill="#000" opacity="0.1"/>
+</svg>

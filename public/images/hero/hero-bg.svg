@@ -1,0 +1,43 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="70%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="55%" stop-color="#0d0d0d"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6FF3D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3DD6FF" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="120"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#g1)"/>
+
+  <!-- ambient glow blobs -->
+  <ellipse cx="1500" cy="250" rx="420" ry="320" fill="#C6FF3D" opacity="0.08" filter="url(#blur2)"/>
+  <ellipse cx="300" cy="800" rx="380" ry="300" fill="#3DD6FF" opacity="0.07" filter="url(#blur2)"/>
+
+  <!-- large faint bar-path trajectory lines, athlete's lift arc -->
+  <g opacity="0.5" filter="url(#blur1)">
+    <path d="M 200 1080 C 400 700, 500 500, 480 250" stroke="#C6FF3D" stroke-width="3" fill="none"/>
+    <path d="M 1700 1080 C 1500 750, 1450 450, 1550 150" stroke="#3DD6FF" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- sharp foreground bar-path mark, faint, large scale, echoing the logo geometry -->
+  <g opacity="0.9" transform="translate(660,300)">
+    <path d="M 0 560 L 0 180 L 300 460 L 600 180 L 600 560"
+          fill="none" stroke="url(#glow)" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter" opacity="0.35"/>
+  </g>
+
+  <!-- fine grid texture lines for industrial gym feel -->
+  <g stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1">
+    <line x1="0" y1="120" x2="1920" y2="120"/>
+    <line x1="0" y1="960" x2="1920" y2="960"/>
+    <line x1="160" y1="0" x2="160" y2="1080"/>
+    <line x1="1760" y1="0" x2="1760" y2="1080"/>
+  </g>
+
+  <!-- vignette -->
+  <rect width="1920" height="1080" fill="#000000" opacity="0.25"/>
+</svg>

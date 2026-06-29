@@ -1,0 +1,11 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgrad" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#1c1c1c"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgrad)"/>
+  <path d="M 40 400 C 180 200, 420 500, 560 200" fill="none" stroke="#9A9A9A" stroke-width="8" opacity="0.75"/>
+  <rect width="600" height="600" fill="#000000" opacity="0.08"/>
+</svg>

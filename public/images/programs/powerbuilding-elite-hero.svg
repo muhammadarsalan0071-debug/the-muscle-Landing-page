@@ -1,0 +1,13 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgrad" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </radialGradient>
+  </defs>
+  
+        <rect x="0" y="0" width="600" height="600" fill="url(#bgrad)"/>
+        <rect x="260" y="100" width="80" height="34" fill="#C6FF3D" opacity="0.95"/><rect x="246" y="155" width="108" height="34" fill="#C6FF3D" opacity="0.85"/><rect x="232" y="210" width="136" height="34" fill="#C6FF3D" opacity="0.75"/><rect x="218" y="265" width="164" height="34" fill="#C6FF3D" opacity="0.6499999999999999"/><rect x="204" y="320" width="192" height="34" fill="#C6FF3D" opacity="0.5499999999999999"/><rect x="190" y="375" width="220" height="34" fill="#C6FF3D" opacity="0.44999999999999996"/><rect x="176" y="430" width="248" height="34" fill="#C6FF3D" opacity="0.34999999999999987"/>
+        
+  <rect width="600" height="600" fill="#000000" opacity="0.06"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgrad" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#1c1c1c"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgrad)"/>
+  <line x1="300" y1="300" x2="560.0" y2="300.0" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="525.2444054423416" y2="429.8651524348469" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="430.2695552544153" y2="525.0107619066627" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="300.4670447154972" y2="559.9995805174187" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="170.53966943217813" y2="525.4773221618314" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="75.2236076912871" y2="430.6735377216045" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="40.00167792897133" y2="300.93408792393956" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="74.29048868644131" y2="170.94490904038494" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="168.92290146715166" y2="75.45870259524648" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="298.5988718817228" y2="40.003775335109594" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="428.6494349178493" y2="74.05902785170181" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/><line x1="300" y1="300" x2="524.3054779533862" y2="168.51976361405883" stroke="#3DD6FF" stroke-width="6" opacity="0.6"/>
+  <rect width="600" height="600" fill="#000000" opacity="0.08"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <!-- abstract athlete silhouette suggestion via geometric form, not literal figure -->
+  <g opacity="0.9">
+    <path d="M 250 850 L 250 500 L 400 650 L 550 500 L 550 850" fill="none" stroke="#C6FF3D" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter" opacity="0.85"/>
+    <circle cx="400" cy="300" r="70" fill="none" stroke="#3DD6FF" stroke-width="10" opacity="0.5"/>
+  </g>
+  <rect width="800" height="1000" fill="#000" opacity="0.12"/>
+</svg>

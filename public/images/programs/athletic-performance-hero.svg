@@ -1,0 +1,14 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgrad" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </radialGradient>
+  </defs>
+  
+        <rect x="0" y="0" width="600" height="600" fill="url(#bgrad)"/>
+        <line x1="300" y1="300" x2="560.0" y2="300.0" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="540.2781767662852" y2="399.3297426246027" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="484.1046325394629" y2="483.59053428079926" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="400.0012497014767" y2="539.9994792872328" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="300.72704401915894" y2="559.9989834730018" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="201.34254115507983" y2="540.5549954049237" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="116.92499955274687" y2="484.61729120328425" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="60.28109485297546" y2="400.67197482473387" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="40.004066100044554" y2="301.454082353242" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="59.170066961417746" y2="202.01559638068932" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="114.87149373643936" y2="117.4419649299906" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="198.65808725031962" y2="60.56354346040749" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="297.8188906827826" y2="40.00914869529282" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="397.3105822106882" y2="58.897012482597205" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="482.03964219144734" y2="114.36172627712293" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/><line x1="300" y1="300" x2="539.1521356735261" y2="197.988941762222" stroke="#3DD6FF" stroke-width="5" opacity="0.55"/>
+        <circle cx="300" cy="300" r="36" fill="#3DD6FF"/>
+        
+  <rect width="600" height="600" fill="#000000" opacity="0.06"/>
+</svg>
